@@ -1,0 +1,9 @@
+!cam-b3lyp aug-cc-pVDZ cpcm(water)
+%tddft
+	nroots 20
+	donto true
+	triplets true
+	cpcmeq false
+end
+%pal nprocs 16 end
+*xyzfile -2 1 filename_opt.xyz 
