@@ -1,6 +1,6 @@
 !cam-b3lyp aug-cc-pVDZ cpcm(water)
 %tddft
-	nroots 20
+	nroots 5
 	donto true
 	triplets true
 	cpcmeq false
